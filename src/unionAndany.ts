@@ -10,7 +10,7 @@ airlinesSeat = 'aisle'
 
 const orders = ['12', '20','28', '30', '42']
 
-let currentOrder: string | undefined;
+let currentOrder: string | undefined; // u also use "any" in replace of undefined
 for (let order of orders){
     if (order==='30'){
         currentOrder =order
